@@ -10,7 +10,7 @@ from peft import PeftModel
 from tqdm import tqdm
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
-BASE_MODEL_ID = "mistralai/Mistral-7B-v0.3"
+BASE_MODEL_ID = "mistralai/Mistral-7B-Instruct-v0.3"
 GSM8K_EVAL_PATH = Path("data/gsm8k_eval.jsonl")
 XSUM_EVAL_PATH = Path("data/xsum_eval.jsonl")
 RESULTS_DIR = Path("eval_results")
